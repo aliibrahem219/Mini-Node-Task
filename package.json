@@ -1,0 +1,65 @@
+{
+  "name": "mini-node-task",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index",
+    "dev": "nodemon",
+    "test": "cross-env NODE_ENV=test node index",
+    "staging": "cross-env NODE_ENV=staging node index",
+    "seed": "node seeders/initial_roles/index.js"
+  },
+  "keywords": [],
+  "author": "Ali Hani Ibrahim",
+  "license": "ISC",
+  "description": "Mini Backend Task API Using Node.js & Express.js & Mongo Database",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aliibrahem219/Mini-Node-Task"
+  },
+  "engines": {
+    "node": ">=26.13.1",
+    "npm": ">=11.20.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  },
+  "nodemonConfig": {
+    "watch": [
+      "*.*",
+      ".env",
+      "*"
+    ],
+    "ignore": [
+      "node_modules",
+      "assets/images"
+    ],
+    "ext": "*",
+    "verbose": true,
+    "env": {
+      "NODE_ENV": "development",
+      "PORT": "3030"
+    },
+    "restartable": "rs"
+  },
+  "dependencies": {
+    "@mapbox/polyline": "^1.2.1",
+    "@socket.io/redis-adapter": "^8.3.0",
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.2.0",
+    "hpp": "^0.2.3",
+    "joi": "^18.0.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.4",
+    "nodemon": "^3.1.11",
+    "redis": "^5.11.0",
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3"
+  }
+}
